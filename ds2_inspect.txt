@@ -1,0 +1,20 @@
+
+[1_part_1]
+  FILE: gt.txt
+  TOTAL LINES: 6353
+  FIRST 5 LINES:
+    'images/1376646.jpg	ಆದರೆ'
+    'images/1376647.jpg	ಇಷ್ಟಕ್ಕೇ'
+    'images/1376649.jpg	ಖಂಡನೆಯನ್ನು'
+    'images/1376651.jpg	ಮೇದಿ'
+    'images/1376652.jpg	ಎಲ್ಲಕ್ಕಿತ'
+
+[2_part_2]
+  FILE: gt.txt
+  TOTAL LINES: 27676
+  FIRST 5 LINES:
+    'images/140713.jpg	ತನ್ನ'
+    'images/140714.jpg	ಅದರಣೀಯ'
+    'images/140715.jpg	ಸರ್'
+    'images/140716.jpg	ಮೊದಲಿಗೆ'
+    'images/140717.jpg	ರಿಯೋದಲ್ಲಿ'
